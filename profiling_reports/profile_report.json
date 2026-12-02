@@ -1,0 +1,165 @@
+{
+    "dataset_overview": {
+        "total_rows": 836,
+        "total_columns": 10,
+        "duplicate_rows": 0,
+        "memory_usage_kb": 115.97
+    },
+    "columns": {
+        "Unnamed: 0": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "high_missing_flag": false,
+            "unique_values": 836,
+            "stats": {
+                "mean": 417.5,
+                "median": 417.5,
+                "std": 241.48,
+                "min": 0.0,
+                "max": 835.0,
+                "zero_count": 1,
+                "outlier_count": 0
+            }
+        },
+        "Brand me": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "high_missing_flag": false,
+            "unique_values": 427,
+            "categorical_stats": {
+                "most_frequent": "Kechaoda A27",
+                "empty_strings": 0
+            }
+        },
+        "Ratings": {
+            "dtype": "float64",
+            "null_count": 31,
+            "null_percentage": 3.71,
+            "high_missing_flag": false,
+            "unique_values": 20,
+            "stats": {
+                "mean": 4.1,
+                "median": 4.1,
+                "std": 0.37,
+                "min": 2.8,
+                "max": 4.8,
+                "zero_count": 0,
+                "outlier_count": 2
+            }
+        },
+        "RAM": {
+            "dtype": "float64",
+            "null_count": 7,
+            "null_percentage": 0.84,
+            "high_missing_flag": false,
+            "unique_values": 13,
+            "stats": {
+                "mean": 6.07,
+                "median": 6.0,
+                "std": 2.53,
+                "min": 0.0,
+                "max": 34.0,
+                "zero_count": 2,
+                "outlier_count": 399
+            }
+        },
+        "ROM": {
+            "dtype": "float64",
+            "null_count": 4,
+            "null_percentage": 0.48,
+            "high_missing_flag": false,
+            "unique_values": 22,
+            "stats": {
+                "mean": 64.37,
+                "median": 40.0,
+                "std": 53.45,
+                "min": 0.0,
+                "max": 256.0,
+                "zero_count": 1,
+                "outlier_count": 175
+            }
+        },
+        "Mobile_Size": {
+            "dtype": "float64",
+            "null_count": 2,
+            "null_percentage": 0.24,
+            "high_missing_flag": false,
+            "unique_values": 47,
+            "stats": {
+                "mean": 5.6,
+                "median": 4.77,
+                "std": 3.9,
+                "min": 2.0,
+                "max": 44.0,
+                "zero_count": 0,
+                "outlier_count": 8
+            }
+        },
+        "Primary_Cam": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "high_missing_flag": false,
+            "unique_values": 11,
+            "stats": {
+                "mean": 47.98,
+                "median": 48.0,
+                "std": 11.17,
+                "min": 5.0,
+                "max": 64.0,
+                "zero_count": 0,
+                "outlier_count": 378
+            }
+        },
+        "Selfi_Cam": {
+            "dtype": "float64",
+            "null_count": 269,
+            "null_percentage": 32.18,
+            "high_missing_flag": true,
+            "unique_values": 23,
+            "stats": {
+                "mean": 9.78,
+                "median": 8.0,
+                "std": 6.5,
+                "min": 0.0,
+                "max": 61.0,
+                "zero_count": 5,
+                "outlier_count": 10
+            }
+        },
+        "Battery_Power": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "high_missing_flag": false,
+            "unique_values": 49,
+            "stats": {
+                "mean": 3274.69,
+                "median": 3000.0,
+                "std": 927.52,
+                "min": 1020.0,
+                "max": 6000.0,
+                "zero_count": 0,
+                "outlier_count": 91
+            }
+        },
+        "Price": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "high_missing_flag": false,
+            "unique_values": 253,
+            "stats": {
+                "mean": 18220.35,
+                "median": 1697.0,
+                "std": 52805.55,
+                "min": 479.0,
+                "max": 573000.0,
+                "zero_count": 0,
+                "outlier_count": 62
+            }
+        }
+    }
+}

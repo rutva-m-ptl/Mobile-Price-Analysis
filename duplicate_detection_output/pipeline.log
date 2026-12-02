@@ -1,0 +1,9 @@
+2026-12-02 14:46:10,379 - INFO - Libraries loaded and logging initialized.
+2026-12-02 14:46:33,227 - INFO - Loaded dataset with 836 rows and 9 columns.
+2026-12-02 14:47:09,263 - INFO - Exact Duplicate Check: Found 206 exact duplicates in 14934.47 ms.
+2026-12-02 14:47:09,265 - INFO - Remaining unique records for fuzzy matching: 630
+2026-12-02 14:48:48,579 - INFO - Blocking Optimization: Reduced comparisons from 90951 to 3433 pairs.
+2026-12-02 14:49:30,669 - INFO - Levenshtein found 174 near-duplicate pairs in 574.58 ms.
+2026-12-02 14:49:30,670 - INFO - Jaccard found 62 near-duplicate pairs in 7.70 ms.
+2026-12-02 14:49:30,671 - INFO - TF-IDF found 59 near-duplicate pairs in 6158.64 ms.
+2026-12-02 14:50:51,306 - INFO - Performance visualizations saved to duplicate_detection_output/performance_charts.png

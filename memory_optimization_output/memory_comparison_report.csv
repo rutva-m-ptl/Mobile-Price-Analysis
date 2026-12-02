@@ -1,0 +1,10 @@
+Column,Original Dtype,Optimized Dtype,Original (Bytes),Optimized (Bytes),Memory Saved (%)
+Brand me,object,category,58433,48663,16.7
+Ratings,float64,float32,6688,3344,50.0
+RAM,float64,float32,6688,3344,50.0
+ROM,float64,float32,6688,3344,50.0
+Mobile_Size,float64,float32,6688,3344,50.0
+Primary_Cam,int64,uint8,6688,836,87.5
+Selfi_Cam,float64,float32,6688,3344,50.0
+Battery_Power,int64,uint16,6688,1672,75.0
+Price,int64,uint32,6688,3344,50.0

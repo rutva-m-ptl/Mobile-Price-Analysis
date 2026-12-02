@@ -1,0 +1,296 @@
+Record_A,Record_B,Similarity,Method
+I Kall K3310,I Kall K3312,0.917,Levenshtein
+I Kall K27 New,I Kall K22 New,0.929,Levenshtein
+I Kall K27 New,I Kall K25 New,0.929,Levenshtein
+I Kall K27 New,I Kall lk22 new,0.867,Levenshtein
+I Kall K27 New,I Kall K20 New,0.929,Levenshtein
+I Kall K27 New,I Kall K34 New,0.857,Levenshtein
+I Kall K27 New,I Kall K33 New,0.857,Levenshtein
+I Kall K18 New Coo of Two Mobiles,I Kall K20 New Coo of Two Mobiles,0.939,Levenshtein
+I Kall K18 New Coo of Two Mobiles,I Kall K24 New Coo of Two Mobiles,0.939,Levenshtein
+I Kall K22 New,I Kall K25 New,0.929,Levenshtein
+I Kall K22 New,I Kall lk22 new,0.933,Levenshtein
+I Kall K22 New,I Kall K20 New,0.929,Levenshtein
+I Kall K22 New,I Kall K34 New,0.857,Levenshtein
+I Kall K22 New,I Kall K33 New,0.857,Levenshtein
+I Kall K3310 Coo Of Two Mobile,I Kall K 2180 Coo of Two Mobiles,0.875,Levenshtein
+I Kall K3310 Coo Of Two Mobile,I Kall K55 Coo Of Two Mobile,0.867,Levenshtein
+I Kall K3310 Coo Of Two Mobile,I Kall K71 Coo Of Two Mobile,0.9,Levenshtein
+I Kall K3310 Coo Of Two Mobile,I Kall K99 Coo Of Two Mobile,0.867,Levenshtein
+I Kall K3310 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.867,Levenshtein
+I Kall K3310 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.9,Levenshtein
+I Kall K3310 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.9,Levenshtein
+I Kall K 2180 Coo of Two Mobiles,I Kall K28 Coo of Two Mobiles,0.906,Levenshtein
+I Kall K 2180 Coo of Two Mobiles,I Kall K25 Coo of Two Mobiles,0.875,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K71 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K99 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.929,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K44 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K28 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K25 Coo of Two Mobiles,0.931,Levenshtein
+I Kall K55 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K25 New,I Kall lk22 new,0.867,Levenshtein
+I Kall K25 New,I Kall K20 New,0.929,Levenshtein
+I Kall K25 New,I Kall K34 New,0.857,Levenshtein
+I Kall K25 New,I Kall K33 New,0.857,Levenshtein
+I Kall lk22 new,I Kall K20 New,0.867,Levenshtein
+I Kall K71 Coo Of Two Mobile,I Kall K99 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K71 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K71 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,1.0,Levenshtein
+I Kall K71 Coo Of Two Mobile,I Kall K44 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K71 Coo Of Two Mobile,I Kall K28 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K71 Coo Of Two Mobile,I Kall K25 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K71 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.964,Levenshtein
+I Kall K99 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K99 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.929,Levenshtein
+I Kall K99 Coo Of Two Mobile,I Kall K44 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K99 Coo Of Two Mobile,I Kall K28 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K99 Coo Of Two Mobile,I Kall K25 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K99 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K88 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.929,Levenshtein
+I Kall K88 Coo Of Two Mobile,I Kall K44 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K88 Coo Of Two Mobile,I Kall K28 Coo of Two Mobiles,0.931,Levenshtein
+I Kall K88 Coo Of Two Mobile,I Kall K25 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K88 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.929,Levenshtein
+I Kall K71 Coo of Two Mobile,I Kall K44 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K71 Coo of Two Mobile,I Kall K28 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K71 Coo of Two Mobile,I Kall K25 Coo of Two Mobiles,0.897,Levenshtein
+I Kall K71 Coo of Two Mobile,I Kall K11 Coo Of Two Mobile,0.964,Levenshtein
+I Kall K44 Coo of Two Mobiles,I Kall K28 Coo of Two Mobiles,0.931,Levenshtein
+I Kall K44 Coo of Two Mobiles,I Kall K25 Coo of Two Mobiles,0.931,Levenshtein
+I Kall K44 Coo of Two Mobiles,I Kall K11 Coo Of Two Mobile,0.897,Levenshtein
+I Kall K20 New Coo of Two Mobiles,I Kall K24 New Coo of Two Mobiles,0.97,Levenshtein
+I Kall K20 New,I Kall K34 New,0.857,Levenshtein
+I Kall K20 New,I Kall K33 New,0.857,Levenshtein
+I Kall K34 New,I Kall K33 New,0.929,Levenshtein
+I Kall K28 Coo of Two Mobiles,I Kall K25 Coo of Two Mobiles,0.966,Levenshtein
+I Kall K28 Coo of Two Mobiles,I Kall K11 Coo Of Two Mobile,0.897,Levenshtein
+I Kall K25 Coo of Two Mobiles,I Kall K11 Coo Of Two Mobile,0.897,Levenshtein
+Nokia 105 ss,Nokia 105 SS,1.0,Levenshtein
+Nokia 106,Nokia 105,0.889,Levenshtein
+"Samsung Galaxy A50 (White, 64 )","Samsung Galaxy A21s (White, 64 )",0.906,Levenshtein
+"Samsung Galaxy A50 (White, 64 )","Samsung Galaxy A50 (Blue, 64 )",0.871,Levenshtein
+"Samsung Galaxy A70s (Prism Crush Red, 128 )","Samsung Galaxy A50s (Prism Crush Black, 128 )",0.867,Levenshtein
+"Samsung Galaxy A70s (Prism Crush Red, 128 )","Samsung Galaxy A70s (Prism Crush White, 128 )",0.889,Levenshtein
+"Samsung Galaxy S10 Lite (Prism Blue, 512 )","Samsung Galaxy S10 Lite (Prism Black, 512 )",0.93,Levenshtein
+"Samsung Galaxy S10 Lite (Prism Blue, 512 )","Samsung Galaxy S10 Lite (Prism White, 128 )",0.86,Levenshtein
+"Samsung Galaxy S10 Lite (Prism Black, 512 )","Samsung Galaxy S10e (Prism Black, 128 )",0.86,Levenshtein
+"Samsung Galaxy S20+ (Cosmic Black, 128 )","Samsung Galaxy S20+ (Cosmic Gray, 128 )",0.9,Levenshtein
+"Samsung Galaxy M01 (Black, 32 )","Samsung Galaxy M01 (Blue, 32 )",0.903,Levenshtein
+"Samsung Galaxy A20s (Blue, 64 )","Samsung Galaxy A21s (Black, 64 )",0.875,Levenshtein
+"Samsung Galaxy A20s (Blue, 64 )","Samsung Galaxy A50 (Blue, 64 )",0.935,Levenshtein
+"Samsung Galaxy Note10 Lite (Aura Black, 128 )","Samsung Galaxy Note10 Lite (Aura Glow, 128 )",0.911,Levenshtein
+"Samsung Galaxy A71 (Prism Crush Black, 128 )","Samsung Galaxy A51 (Prism Crush White, 128 )",0.864,Levenshtein
+"Samsung Galaxy A71 (Prism Crush Black, 128 )","Samsung Galaxy A50s (Prism Crush Black, 128 )",0.933,Levenshtein
+"Samsung Galaxy A51 (Prism Crush White, 128 )","Samsung Galaxy A70s (Prism Crush White, 128 )",0.933,Levenshtein
+"Samsung Galaxy A50s (Prism Crush Black, 128 )","Samsung Galaxy A70s (Prism Crush White, 128 )",0.867,Levenshtein
+"Apple iPhone 11 Pro (Space Grey, 512 )","Apple iPhone 11 Pro (Space Grey, 256 )",0.921,Levenshtein
+"Apple iPhone 11 Pro Max (Gold, 64 )","Apple iPhone 11 Pro (Gold, 64 )",0.886,Levenshtein
+"Apple iPhone 11 Pro Max (Gold, 64 )","Apple iPhone 11 Pro Max (Silver, 64 )",0.865,Levenshtein
+"Apple iPhone XS (Silver, 256 )","Apple iPhone XS (Silver, 512 )",0.9,Levenshtein
+"Apple iPhone 8 Plus (Gold, 64 )","Apple iPhone 7 Plus (Gold, 32 )",0.903,Levenshtein
+"Apple iPhone 8 Plus (Gold, 64 )","Apple iPhone 8 Plus (Gold, 256 )",0.906,Levenshtein
+"Apple iPhone 7 Plus (Gold, 32 )","Apple iPhone 7 Plus (Rose Gold, 32 )",0.861,Levenshtein
+"Apple iPhone 7 Plus (Gold, 32 )","Apple iPhone 8 Plus (Gold, 256 )",0.875,Levenshtein
+"Apple iPhone 8 (Space Grey, 64 )","Apple iPhone 6s (Space Grey, 32 )",0.879,Levenshtein
+"OPPO A5s (Red, 32 )","OPPO A1K (Red, 32 )",0.895,Levenshtein
+"OPPO A5s (Black, 32 )","OPPO A5s (Blue, 32 )",0.857,Levenshtein
+"OPPO A5s (Black, 32 )","OPPO A12 (Black, 32 )",0.905,Levenshtein
+"OPPO A5s (Blue, 32 )","OPPO A12 (Blue, 32 )",0.9,Levenshtein
+"OPPO F11 Pro (Aurora Green, 64 )","OPPO F11 Pro (Aurora Green, 128 )",0.909,Levenshtein
+"OPPO A12 (Blue, 32 )","OPPO A12 (Black, 32 )",0.857,Levenshtein
+"OnePlus 7 Pro (Mirror Grey, 128 )","OnePlus 7 (Mirror Grey, 128 )",0.879,Levenshtein
+"OnePlus 7 (Mirror Grey, 256 )","OnePlus 7 (Mirror Grey, 128 )",0.897,Levenshtein
+Kechaoda K112,Kechaoda K115,0.923,Levenshtein
+Kechaoda K112,Kechaoda K111,0.923,Levenshtein
+Kechaoda K9,Kechaoda K2,0.909,Levenshtein
+Kechaoda K35,Kechaoda K33,0.917,Levenshtein
+Kechaoda K66 Plus,Kechaoda K116 Plus,0.889,Levenshtein
+Kechaoda K115,Kechaoda K111,0.923,Levenshtein
+InFocus Vibe 1,InFocus VIBE 2,0.929,Levenshtein
+Blacear I7 Trio,Blacear i7 Trio,1.0,Levenshtein
+Karbonn K-Pebble,Karbonn K Pebble,0.938,Levenshtein
+Karbonn KX21,Karbonn KX23,0.917,Levenshtein
+Karbonn KX21,Karbonn KX1,0.917,Levenshtein
+Karbonn KX21,Karbonn KX24,0.917,Levenshtein
+Karbonn KX23,Karbonn KX24,0.917,Levenshtein
+Micax X742,Micax X749,0.9,Levenshtein
+Micax X742,Micax X772,0.9,Levenshtein
+Micax X742,Micax X740,0.9,Levenshtein
+Micax X749,Micax X740,0.9,Levenshtein
+Micax X516,Micax X512,0.9,Levenshtein
+Micax X940,Micax X740,0.9,Levenshtein
+Micax X772,Micax X773,0.9,Levenshtein
+Micax X412,Micax X512,0.9,Levenshtein
+Micax X750,Micax X740,0.9,Levenshtein
+Snexian Guru 332,Snexian Guru 324,0.875,Levenshtein
+Snexian GURU 106,Snexian Guru 106,1.0,Levenshtein
+Lava Prime X,Lava PRIME Z,0.917,Levenshtein
+Lava A7,Lava A1 ,0.857,Levenshtein
+Lava A7,Lava A3,0.857,Levenshtein
+Lava A7,Lava A1,0.857,Levenshtein
+Lava A1 ,Lava A3,0.857,Levenshtein
+Lava A1 ,Lava A1,1.0,Levenshtein
+Lava Gem,Lava GEM,1.0,Levenshtein
+Lava A3,Lava A1,0.857,Levenshtein
+"Gee F103 Pro (Grey, 16 )","Gee F103 Pro (Gold, 16 )",0.875,Levenshtein
+Itel it2161,Itel It2171,0.909,Levenshtein
+Itel it2161,Itel It 2161,0.917,Levenshtein
+Itel It 2163,Itel It 2161,0.917,Levenshtein
+Itel It 2163,Itel IT 2163,1.0,Levenshtein
+Itel IT5025,ITEL IT5025,1.0,Levenshtein
+Itel It 2161,Itel IT 2163,0.917,Levenshtein
+Inovu A9,Inovu A7,0.875,Levenshtein
+Inovu A7,Inovu A7i,0.889,Levenshtein
+"Alcatel 5V (Spectrum Blue, 32 )","Alcatel 5V (Spectrum Black, 32 )",0.906,Levenshtein
+"Alcatel 1 (Metallic Blue, 8 )","Alcatel 1 (Metallic Black, 8 )",0.9,Levenshtein
+"Redmi Note 5 Pro (Gold, 64 )","Redmi Note 6 Pro (Red, 64 )",0.857,Levenshtein
+"Redmi K20 Pro (Pearl White, 256 )","Redmi K20 Pro (Pearl White, 128 )",0.909,Levenshtein
+"Redmi K20 (Carbon Black, 128 )","Redmi K20 Pro (Carbon Black, 128 )",0.882,Levenshtein
+"Redmi K20 (Carbon Black, 128 )","Redmi K20 (Carbon Black, 64 )",0.9,Levenshtein
+"Redmi K20 Pro (Carbon Black, 128 )","Redmi K20 Pro (Carbon Black, 256 )",0.912,Levenshtein
+Salora VOLT 2,Salora Volt 2,1.0,Levenshtein
+"Vivo V7 (Gold, 32 )","Vivo Y81 (Gold, 32 )",0.85,Levenshtein
+"Vivo V7 (Gold, 32 )","Vivo V7+ (Gold, 64 )",0.85,Levenshtein
+"Vivo X21 (Black, 128 )","Vivo NEX (Black, 128 )",0.864,Levenshtein
+"Vivo S1 (Diamond Black, 64 )","Vivo S1 (Diamond Black, 128 )",0.897,Levenshtein
+"Vivo V17Pro (Glacier Ice White, 128 )","Vivo V17 (Glacier ice white, 128 )",0.919,Levenshtein
+"Vivo Y81 (Black, 32 )","Vivo Y91i (Black, 32 )",0.909,Levenshtein
+"Vivo Y15 (Aqua Blue, 64 )","Vivo Y12 (Aqua Blue, 64 )",0.96,Levenshtein
+GAMMA K2 no,GAMMA K1 no,0.909,Levenshtein
+MTR MT 310,MTR Mt310,0.9,Levenshtein
+MTR Mt312,MTR Mt310,0.889,Levenshtein
+MTR Ba,MTR BA,1.0,Levenshtein
+"Honor 9N (Midnight Black, 64 )","Honor 9N (Midnight Black, 128 )",0.903,Levenshtein
+"Honor 9N (Midnight Black, 64 )","Honor Play (Midnight Black, 64 )",0.875,Levenshtein
+"Honor 9N (Midnight Black, 128 )","Honor 20 (Midnight Black, 128 )",0.935,Levenshtein
+"Honor 9N (Sapphire Blue, 128 )","Honor 9X (Sapphire Blue, 128 )",0.967,Levenshtein
+"Honor 9N (Sapphire Blue, 128 )","Honor 20 (Sapphire Blue, 128 )",0.933,Levenshtein
+"Honor 9X (Sapphire Blue, 128 )","Honor 20 (Sapphire Blue, 128 )",0.933,Levenshtein
+"Realme rzo 10 (That Green, 128 )","Realme rzo 10 (That Blue, 128 )",0.875,Levenshtein
+"Realme rzo 10 (That White, 128 )","Realme rzo 10 (That Blue, 128 )",0.875,Levenshtein
+"Realme X2 Pro (Lur White, 128 )","Realme X2 Pro (Lur White, 256 )",0.903,Levenshtein
+"Realme X2 Pro (Neptune Blue, 128 )","Realme X2 Pro (Neptune Blue, 64 )",0.912,Levenshtein
+"iQOO 3 (Quantum Silver, 128 )","iQOO 3 (Quantum Silver, 256 )",0.897,Levenshtein
+I Kall K18 New Coo of Two Mobiles,I Kall K20 New Coo of Two Mobiles,0.778,Jaccard
+I Kall K18 New Coo of Two Mobiles,I Kall K24 New Coo of Two Mobiles,0.778,Jaccard
+I Kall K3312,I Kall K3312 Coo,0.75,Jaccard
+I Kall K3310 Coo Of Two Mobile,I Kall K55 Coo Of Two Mobile,0.75,Jaccard
+I Kall K3310 Coo Of Two Mobile,I Kall K71 Coo Of Two Mobile,0.75,Jaccard
+I Kall K3310 Coo Of Two Mobile,I Kall K99 Coo Of Two Mobile,0.75,Jaccard
+I Kall K3310 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.75,Jaccard
+I Kall K3310 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.75,Jaccard
+I Kall K3310 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.75,Jaccard
+I Kall K55 Coo Of Two Mobile,I Kall K71 Coo Of Two Mobile,0.75,Jaccard
+I Kall K55 Coo Of Two Mobile,I Kall K99 Coo Of Two Mobile,0.75,Jaccard
+I Kall K55 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.75,Jaccard
+I Kall K55 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.75,Jaccard
+I Kall K55 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.75,Jaccard
+I Kall K71 Coo Of Two Mobile,I Kall K99 Coo Of Two Mobile,0.75,Jaccard
+I Kall K71 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.75,Jaccard
+I Kall K71 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,1.0,Jaccard
+I Kall K71 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.75,Jaccard
+I Kall K99 Coo Of Two Mobile,I Kall K88 Coo Of Two Mobile,0.75,Jaccard
+I Kall K99 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.75,Jaccard
+I Kall K99 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.75,Jaccard
+I Kall K88 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,0.75,Jaccard
+I Kall K88 Coo Of Two Mobile,I Kall K11 Coo Of Two Mobile,0.75,Jaccard
+I Kall K71 Coo of Two Mobile,I Kall K11 Coo Of Two Mobile,0.75,Jaccard
+I Kall K44 Coo of Two Mobiles,I Kall K28 Coo of Two Mobiles,0.75,Jaccard
+I Kall K44 Coo of Two Mobiles,I Kall K25 Coo of Two Mobiles,0.75,Jaccard
+I Kall K20 New Coo of Two Mobiles,I Kall K24 New Coo of Two Mobiles,0.778,Jaccard
+I Kall K28 Coo of Two Mobiles,I Kall K25 Coo of Two Mobiles,0.75,Jaccard
+Nokia 105 ss,Nokia 105 SS,1.0,Jaccard
+"Samsung Galaxy A70s (Prism Crush Red, 128 )","Samsung Galaxy A70s (Prism Crush White, 128 )",0.778,Jaccard
+"Samsung Galaxy S10 Lite (Prism Blue, 512 )","Samsung Galaxy S10 Lite (Prism Black, 512 )",0.778,Jaccard
+"Samsung Galaxy S20+ (Cosmic Black, 128 )","Samsung Galaxy S20+ (Cosmic Gray, 128 )",0.75,Jaccard
+"Samsung Galaxy Note10 Lite (Aura Black, 128 )","Samsung Galaxy Note10 Lite (Aura Glow, 128 )",0.778,Jaccard
+"Samsung Galaxy A71 (Prism Crush Black, 128 )","Samsung Galaxy A50s (Prism Crush Black, 128 )",0.778,Jaccard
+"Samsung Galaxy A51 (Prism Crush White, 128 )","Samsung Galaxy A70s (Prism Crush White, 128 )",0.778,Jaccard
+"Apple iPhone 11 Pro (Space Grey, 512 )","Apple iPhone 11 Pro (Space Grey, 256 )",0.778,Jaccard
+"Apple iPhone 11 Pro Max (Gold, 64 )","Apple iPhone 11 Pro (Gold, 64 )",0.875,Jaccard
+"Apple iPhone 11 Pro Max (Gold, 64 )","Apple iPhone 11 Pro Max (Silver, 64 )",0.778,Jaccard
+"Apple iPhone 8 Plus (Gold, 64 )","Apple iPhone 8 Plus (Gold, 256 )",0.75,Jaccard
+"Apple iPhone 7 Plus (Gold, 32 )","Apple iPhone 7 Plus (Silver, 32 )",0.75,Jaccard
+"OPPO F11 Pro (Aurora Green, 64 )","OPPO F11 Pro (Aurora Green, 128 )",0.75,Jaccard
+"OnePlus 7 Pro (Mirror Grey, 128 )","OnePlus 7 (Mirror Grey, 128 )",0.857,Jaccard
+InFocus Selfie C1,InFocus Hero Selfie C1,0.75,Jaccard
+Blacear I7 Trio,Blacear i7 Trio,1.0,Jaccard
+Snexian GURU 106,Snexian Guru 106,1.0,Jaccard
+Lava A1 ,Lava A1,1.0,Jaccard
+Lava Gem,Lava GEM,1.0,Jaccard
+Itel It 2163,Itel IT 2163,1.0,Jaccard
+Itel IT5025,ITEL IT5025,1.0,Jaccard
+Itel Magic 1,ITEL magic 1 max,0.75,Jaccard
+"Redmi K20 Pro (Pearl White, 256 )","Redmi K20 Pro (Pearl White, 128 )",0.75,Jaccard
+"Redmi K20 (Carbon Black, 128 )","Redmi K20 Pro (Carbon Black, 128 )",0.857,Jaccard
+"Redmi Note 6 Pro (Black, 64 )","Redmi Note 6 Pro (Red, 64 )",0.75,Jaccard
+"Redmi K20 Pro (Carbon Black, 128 )","Redmi K20 Pro (Carbon Black, 256 )",0.75,Jaccard
+Salora VOLT 2,Salora Volt 2,1.0,Jaccard
+"Vivo V17Pro (Glacier Ice White, 128 )","Vivo V17 (Glacier ice white, 128 )",0.75,Jaccard
+MTR Ba,MTR BA,1.0,Jaccard
+"Realme rzo 10 (That Green, 128 )","Realme rzo 10 (That White, 128 )",0.75,Jaccard
+"Realme rzo 10 (That Green, 128 )","Realme rzo 10 (That Blue, 128 )",0.75,Jaccard
+"Realme rzo 10 (That White, 128 )","Realme rzo 10 (That Blue, 128 )",0.75,Jaccard
+"Realme X2 Pro (Lur White, 128 )","Realme X2 Pro (Lur White, 256 )",0.75,Jaccard
+"Realme X2 Pro (Neptune Blue, 128 )","Realme X2 Pro (Neptune Blue, 64 )",0.75,Jaccard
+Nokia 105 ss,Nokia 105 SS,1.0,TF-IDF
+Nokia 105 ss,Nokia 105,0.865,TF-IDF
+"Apple iPhone 11 Pro (Space Grey, 512 )","Apple iPhone 11 Pro (Space Grey, 256 )",0.879,TF-IDF
+"Apple iPhone 11 Pro (Space Grey, 512 )","Apple iPhone 11 Pro Max (Space Grey, 64 )",0.852,TF-IDF
+"Samsung Galaxy A70s (Prism Crush Red, 128 )","Samsung Galaxy A70s (Prism Crush White, 128 )",0.899,TF-IDF
+"Samsung Galaxy S10 Lite (Prism Blue, 512 )","Samsung Galaxy S10 Lite (Prism Black, 512 )",0.932,TF-IDF
+"Samsung Galaxy S10 Lite (Prism Blue, 512 )","Samsung Galaxy S10 (Prism White, 512 )",0.861,TF-IDF
+"OnePlus 7 Pro (Mirror Grey, 128 )","OnePlus 7 (Mirror Grey, 256 )",0.877,TF-IDF
+"OnePlus 7 Pro (Mirror Grey, 128 )","OnePlus 7 (Mirror Grey, 128 )",0.963,TF-IDF
+Blacear I7 Trio,Blacear i7 Trio,1.0,TF-IDF
+InFocus Selfie C1,InFocus Hero Selfie C1,0.894,TF-IDF
+"Apple iPhone 11 Pro Max (Gold, 64 )","Apple iPhone 11 Pro (Gold, 64 )",0.926,TF-IDF
+InFocus Vibe 1,InFocus VIBE 2,0.925,TF-IDF
+"Apple iPhone 11 Pro (Space Grey, 256 )","Apple iPhone 11 Pro Max (Space Grey, 64 )",0.867,TF-IDF
+"Alcatel 5V (Spectrum Blue, 32 )","Alcatel 5V (Spectrum Black, 32 )",0.933,TF-IDF
+"Redmi K20 Pro (Pearl White, 256 )","Redmi K20 (Pearl White, 64 )",0.869,TF-IDF
+"Redmi K20 Pro (Pearl White, 256 )","Redmi K20 Pro (Pearl White, 128 )",0.91,TF-IDF
+"Redmi K20 (Pearl White, 64 )","Redmi K20 Pro (Pearl White, 128 )",0.896,TF-IDF
+"Samsung Galaxy S20+ (Cosmic Black, 128 )","Samsung Galaxy S20+ (Cosmic Gray, 128 )",0.851,TF-IDF
+"Redmi K20 (Carbon Black, 128 )","Redmi K20 Pro (Carbon Black, 128 )",0.955,TF-IDF
+"Redmi K20 (Carbon Black, 128 )","Redmi K20 (Carbon Black, 64 )",0.928,TF-IDF
+"Redmi K20 (Carbon Black, 128 )","Redmi K20 Pro (Carbon Black, 256 )",0.855,TF-IDF
+I Kall K18 New Coo of Two Mobiles,I Kall K20 New Coo of Two Mobiles,0.864,TF-IDF
+MTR Mt312,MTR Mt310,0.873,TF-IDF
+MTR Ba,MTR BA,1.0,TF-IDF
+I Kall K3312,I Kall K3312 Coo,0.883,TF-IDF
+"Vivo S1 (Diamond Black, 64 )","Vivo S1 (Diamond Black, 128 )",0.941,TF-IDF
+"Honor 9N (Midnight Black, 64 )","Honor 9N (Midnight Black, 128 )",0.945,TF-IDF
+Lava A1 ,Lava A1,1.0,TF-IDF
+Itel It 2163,Itel IT 2163,1.0,TF-IDF
+"Vivo V17Pro (Glacier Ice White, 128 )","Vivo V17 (Glacier ice white, 128 )",0.907,TF-IDF
+"Apple iPhone XS (Silver, 256 )","Apple iPhone XS (Silver, 512 )",0.868,TF-IDF
+"Honor 9N (Midnight Black, 128 )","Honor 20 (Midnight Black, 128 )",0.866,TF-IDF
+I Kall K71 Coo Of Two Mobile,I Kall K71 Coo of Two Mobile,1.0,TF-IDF
+Itel IT5025,ITEL IT5025,1.0,TF-IDF
+"Honor 9N (Sapphire Blue, 128 )","Honor 20 (Sapphire Blue, 128 )",0.857,TF-IDF
+"OPPO F11 Pro (Aurora Green, 64 )","OPPO F11 Pro (Aurora Green, 128 )",0.949,TF-IDF
+"Apple iPhone 8 Plus (Gold, 64 )","Apple iPhone 7 Plus (Gold, 32 )",0.854,TF-IDF
+"Apple iPhone 8 Plus (Gold, 64 )","Apple iPhone 8 Plus (Gold, 256 )",0.903,TF-IDF
+I Kall K20 New Coo of Two Mobiles,I Kall K28 Coo of Two Mobiles,0.865,TF-IDF
+I Kall K20 New Coo of Two Mobiles,I Kall K24 New Coo of Two Mobiles,0.912,TF-IDF
+"Realme rzo 10 (That White, 128 )","Realme rzo 10 (That Blue, 128 )",0.884,TF-IDF
+"Vivo Y15 (Aqua Blue, 64 )","Vivo Y12 (Aqua Blue, 64 )",0.878,TF-IDF
+"Samsung Galaxy M01 (Black, 32 )","Samsung Galaxy M01 (Blue, 32 )",0.899,TF-IDF
+Snexian GURU 106,Snexian Guru 106,1.0,TF-IDF
+"Redmi K20 Pro (Carbon Black, 128 )","Redmi K20 (Carbon Black, 64 )",0.886,TF-IDF
+"Redmi K20 Pro (Carbon Black, 128 )","Redmi K20 Pro (Carbon Black, 256 )",0.901,TF-IDF
+"Realme X2 Pro (Lur White, 128 )","Realme X2 Pro (Lur White, 256 )",0.91,TF-IDF
+"Realme X2 Pro (Neptune Blue, 128 )","Realme X2 Pro (Neptune Blue, 64 )",0.949,TF-IDF
+"iQOO 3 (Quantum Silver, 128 )","iQOO 3 (Quantum Silver, 256 )",0.935,TF-IDF
+Salora VOLT 2,Salora Volt 2,1.0,TF-IDF
+Lava Gem,Lava GEM,1.0,TF-IDF
+"Redmi K20 (Carbon Black, 64 )","Redmi K20 Pro (Carbon Black, 256 )",0.856,TF-IDF
+Itel Magic 1,ITEL magic 1 max,0.914,TF-IDF
+I Kall K28 Coo of Two Mobiles,I Kall K25 Coo of Two Mobiles,0.905,TF-IDF
+"Samsung Galaxy S10 (Prism White, 512 )","Samsung Galaxy S10 Lite (Prism White, 128 )",0.858,TF-IDF
+Nokia 105 SS,Nokia 105,0.865,TF-IDF
+"Alcatel 1 (Metallic Blue, 8 )","Alcatel 1 (Metallic Black, 8 )",0.92,TF-IDF
+"OnePlus 7 (Mirror Grey, 256 )","OnePlus 7 (Mirror Grey, 128 )",0.91,TF-IDF
